@@ -13,9 +13,9 @@ window.WEDDING = {
     short: 'Văn Long',                       // Tên gọi ngắn — hiện ở bìa, tiêu đề lớn
     full: 'Lê Văn Long',                    // Họ tên đầy đủ
     role: 'Trưởng nam',                  // Trưởng nam / Thứ nam / Út nam...
-    father: 'Hoàng Đăng Mẫn',               // Tên bố (đã có sẵn chữ "Ông" phía trước)
-    mother: 'Nguyễn Thị Tỉnh',            // Tên mẹ (đã có sẵn chữ "Bà" phía trước)
-    address: 'Nam Đồ Sơn, Hải Phòng',
+    father: 'Lê Văn Quân',                  // Tên bố (đã có sẵn chữ "Ông" phía trước)
+    mother: 'Nguyễn Thị Lương',             // Tên mẹ (đã có sẵn chữ "Bà" phía trước)
+    address: 'Xã Đại Đồng, tỉnh Hưng Yên',
     bio: 'Một người mang đến cảm giác an tâm, biến những điều bình dị thành niềm vui và biến một người thành nơi để trở về.',
   },
 
@@ -23,20 +23,20 @@ window.WEDDING = {
   bride: {
     short: 'Hải Yến',
     full: 'Vũ Thị Hải Yến',
-    role: 'Út nữ',
-    father: 'Trần Gia Cảnh',
-    mother: 'Nguyễn Thị Nguyệt',
-    address: 'Khương Đình, Hà Nội',
+    role: 'Trưởng nữ',
+    father: 'Vũ Văn Chiến',
+    mother: 'Nguyễn Thị Xuyên',
+    address: 'Xã Tiên Tiến, tỉnh Hưng Yên',
     bio: 'Một người yêu cái đẹp, trân trọng những điều nhỏ bé và tin rằng hạnh phúc được tạo nên từ những điều bình dị.',
   },
 
   monogram: ['L', 'Y'],                  // 2 chữ cái viết tắt hiện ở logo/màn mở thiệp
-  city: 'Hà Nội',
+  city: 'Hưng Yên',
   // Địa điểm hiện ngay dưới dòng "Hôn lễ được cử hành vào lúc ..." (phần lời mời)
   venue: {
-    room: 'Tại phòng 339',                    // để '' nếu không cần
-    place: 'Trung tâm Hội nghị Quốc gia',
-    address: 'Số 1 đường Phạm Hùng, Từ Liêm, Hà Nội',
+    room: '',                                 // để '' nếu không cần
+    place: 'Tư gia nhà trai',
+    address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
   },
   hashtag: '#LongYenWedding',
 
@@ -66,7 +66,7 @@ window.WEDDING = {
   /* ---------- NGÀY CƯỚI ----------
      Giờ chính lễ / tiệc — dùng cho đồng hồ đếm ngược, lịch, tiêu đề.
      Định dạng: 'YYYY-MM-DDTHH:mm:00+07:00' (giữ nguyên +07:00 = giờ Việt Nam) */
-  date: '2026-12-20T16:30:00+07:00',
+  date: '2026-12-20T12:00:00+07:00',            // Hôn lễ 12:00 ngày 20/12/2026
   lunar: 'Tức ngày 12 tháng 11 năm Bính Ngọ',   // ⚠️ Nhớ kiểm tra lại ngày âm lịch
   rsvpDeadline: '10.12.2026',                   // Hạn khách xác nhận tham dự
 
@@ -85,23 +85,23 @@ window.WEDDING = {
       icon: 'rings',
       title: 'Lễ Vu Quy',
       host: 'Tại nhà gái',
-      date: '2026-11-28T11:00:00+07:00',
+      date: '2026-12-19T16:00:00+07:00',
+      lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // ⚠️ Nhớ kiểm tra lại ngày âm lịch
       place: 'Tư gia nhà gái',
-      address: '',
+      address: 'Xã Tiên Tiến, tỉnh Hưng Yên',
       directions: false,
       hours: 1.5,
-      mapUrl: 'https://maps.app.goo.gl/EdCZq7hEx98DqXfV6'
     },
     {
       icon: 'home',
       title: 'Lễ Thành Hôn',
       host: 'Tại nhà trai',
-      date: '2026-11-28T17:00:00+07:00',
+      date: '2026-12-20T16:30:00+07:00',
       place: 'Tư gia nhà trai',
-      address: 'Số 729, đường tỉnh 361, Nam Đồ Sơn, Hải Phòng',
+      address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
       directions: false,
       hours: 1.5,
-      mapUrl: 'https://maps.app.goo.gl/fXcZLEncqaM5GgAx7'
+      mapUrl: 'https://maps.app.goo.gl/EqRqfgSACVykYANe8',
     },
     {
       icon: 'glass',
@@ -109,9 +109,8 @@ window.WEDDING = {
       host: 'Trân trọng kính mời',
       date: '2026-12-20T16:30:00+07:00',
       main: true,                 // thẻ lớn cuối dòng thời gian
-      room: 'Phòng 339',
-      place: 'Trung tâm Hội nghị Quốc gia',
-      address: 'Số 1 đường Phạm Hùng, Từ Liêm, Hà Nội',
+      place: 'Tư gia nhà trai',
+      address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
       hours: 3,
       mapUrl: 'https://maps.app.goo.gl/EqRqfgSACVykYANe8',
     },
@@ -147,52 +146,19 @@ window.WEDDING = {
 
   /* =====================================================================
      HAI LINK THIỆP
-       • .../wedding_invitation/tiec-cuoi/  → dùng thông tin phía trên (20.12, TT Hội nghị Quốc gia)
+       • .../wedding_invitation/tiec-cuoi/  → dùng thông tin phía trên (20.12, tư gia nhà trai, Đại Đồng, Hưng Yên)
        • .../wedding_invitation/thanh-hon/  → dùng thông tin phía trên, GHI ĐÈ bởi mục 'thanh-hon' dưới đây
      Mục nào không ghi trong 'thanh-hon' thì dùng chung (ảnh, tên, album...).
      Ảnh + tiêu đề xem trước khi gửi Zalo/Facebook sửa trong thanh-hon/index.html và tiec-cuoi/index.html
      ===================================================================== */
   sides: {
     'thanh-hon': {
-      date: '2026-11-28T17:00:00+07:00',             // Giờ tiệc nhà trai: đếm ngược, lịch, ảnh bìa...
-      lunar: 'Tức ngày 20 tháng 10 năm Bính Ngọ',     // ⚠️ Suy ra từ 06.12 = 28/10 âm, nhớ kiểm tra lại
-      rsvpDeadline: '24.11.2026',                     // Hạn phản hồi riêng cho link thành hôn
-      city: 'Hải Phòng',
-      venue: {
-        room: '',
-        place: 'Tư gia nhà trai',
-        address: 'Số 729, đường tỉnh 361, Nam Đồ Sơn, Hải Phòng',
-      },
+      // Ngày giờ, địa điểm, sự kiện: dùng chung thông tin phía trên
       gift: 'groom',                                  // Hộp mừng cưới hiện QR chú rể
       guestSide: 'Nhà trai',                          // Chọn sẵn "Bạn là khách của" trong form
       guestLineWe: 'chúng tôi',                       // Link thành hôn xưng "chúng tôi" (gửi cả người lớn tuổi)
       rsvpEvent: 'lễ thành hôn',                      // "Xác nhận tham dự lễ thành hôn"
-      // Link Web App của Google Sheet riêng cho lễ thành hôn (file "Xác nhận tham dự lễ thành hôn 28/11")
       rsvpEndpoint: 'https://script.google.com/macros/s/AKfycbxAclqGiYf32uU70-HIvZh_yer4kMQdIdHQNdA5fwdp_K_PAxQ1sAgNRsovoQoUdgcC/exec',
-      events: [
-        {
-          icon: 'rings',
-          title: 'Lễ Vu Quy',
-          host: 'Tại nhà gái',
-          date: '2026-11-28T11:00:00+07:00',
-          place: 'Tư gia nhà gái',
-          address: '',
-          directions: false,
-          hours: 1.5,
-        },
-        {
-          icon: 'glass',
-          title: 'Tiệc Cưới',
-          host: 'Trân trọng kính mời',
-          date: '2026-11-28T17:00:00+07:00',
-          main: true,
-          place: 'Tư gia nhà trai',
-          address: 'Số 729, đường tỉnh 361, Nam Đồ Sơn, Hải Phòng',
-          hours: 3,
-          mapUrl: 'https://maps.app.goo.gl/fXcZLEncqaM5GgAx7',
-          mapCoords: '20.7092753,106.7378015',
-        },
-      ],
     },
   },
 };
