@@ -19,13 +19,13 @@ wedding-invitation/
 
 1. Mở `index.html` bằng trình duyệt để xem thử. Khung ảnh nào trống sẽ hiện tên file cần thêm.
 2. Sửa thông tin trong **`js/config.js`**.
-3. Sửa phần **Chuyện tình yêu** (ngày, tiêu đề, nội dung) trực tiếp trong `index.html`.
+3. Sửa phần **Chuyện tình yêu** (mục `story`) và **Album** (mục `album`) cũng trong `js/config.js`.
 4. Đặt ảnh vào `images/` theo đúng tên (xem `images/README.md`).
 5. Đặt nhạc vào `music/song.mp3`.
 
 ## Các phần của thiệp
 
-Màn mở thiệp (kèm tên khách) → Ảnh bìa → Lời mời của hai gia đình + đếm ngược → Cô dâu & chú rể → Chuyện tình yêu → Dải ảnh trích dẫn → Lịch + sự kiện + bản đồ + dress code → Album (bấm để phóng to) → Xác nhận tham dự + sổ lưu bút → Hộp mừng cưới (QR) → Lời cảm ơn.
+Phong bì có con dấu sáp (kèm tên khách) → Ảnh bìa trong khung vòm nở ra khi cuộn → Lời mời của hai gia đình + đếm ngược lật số → Cô dâu & chú rể → Chuyện tình yêu → Dải ảnh trích dẫn → Lịch + vé sự kiện + bản đồ → Album (bấm để phóng to) → Xác nhận tham dự + sổ lưu bút → Phong bì mừng cưới → Lời cảm ơn.
 
 ## Link riêng cho từng khách
 
@@ -60,6 +60,7 @@ Từ đó mọi xác nhận sẽ nằm trong sheet `RSVP`, và sổ lưu bút hi
 ## Tuỳ biến nhanh
 
 - **Đổi tông màu:** sửa `--accent`, `--bg`... ở đầu `css/style.css`. Ví dụ tông xanh sage: `--accent: #7C8C74; --accent-2: #B5C0AC; --accent-soft: #E6EBE1;`
-- **Tắt cánh hoa rơi:** đặt `petals: false` trong `config.js`.
-- **Thêm/bớt ảnh album:** copy hoặc xoá một dòng `<figure class="g ...">` trong `index.html`.
+- **Tắt hạt nhũ vàng lấp lánh:** đặt `petals: false` trong `config.js`.
+- **Thêm/bớt ảnh album:** thêm/xoá đường dẫn ảnh trong mục `album` của `config.js`.
+- **Giao diện cũ:** được lưu trong thư mục `_giao-dien-cu/` (muốn dùng lại thì chép 3 file trong đó đè lên bản hiện tại).
 - **Thêm/bớt sự kiện:** thêm hoặc xoá một khối `{ ... }` trong mục `events` của `config.js`.

@@ -63,6 +63,44 @@ window.WEDDING = {
   heroInterval: 3,        // (slide)   số giây mỗi ảnh đứng yên trước khi chuyển
   heroSpeed: 6,           // (marquee) số giây để mỗi ảnh trôi qua — số càng lớn càng chậm (vd 6 = nhanh, 12 = rất chậm)
 
+  /* ---------- CHUYỆN TÌNH YÊU ----------
+     Mỗi khối là 1 chương. Sửa chữ thoải mái, thêm/bớt khối tùy ý. */
+  story: [
+    {
+      img: 'images/our-love-story/lan-dau-gap.jpg',
+      label: 'Khởi đầu',
+      title: 'Lần đầu gặp gỡ',
+      text: 'Có những cuộc gặp tưởng như rất đỗi bình thường, nhưng lại là khởi đầu của cả một hành trình. Ngày ấy, chúng mình gặp nhau như thế.',
+    },
+    {
+      img: 'images/our-love-story/hen-ho-2.JPG',
+      label: 'Thương nhau',
+      title: 'Chính thức hẹn hò',
+      text: 'Từ những tin nhắn hỏi han, những buổi hẹn đầu còn ngại ngùng, hai đứa dần trở thành một phần không thể thiếu trong ngày của nhau.',
+    },
+    {
+      img: 'images/our-love-story/di-muon-noi.jpg',
+      label: 'Hành trình',
+      title: 'Cùng nhau đi muôn nơi',
+      text: 'Mỗi chuyến đi, mỗi con đường đã qua đều đẹp hơn vì có nhau. Điều đẹp nhất của mỗi hành trình không phải là nơi đến, mà là người đi cùng.',
+    },
+    {
+      img: 'images/our-love-story/cau-hon.jpg',
+      label: 'Hẹn ước',
+      title: 'Về chung một nhà',
+      text: 'Và rồi, một lời cầu hôn, một cái gật đầu. Chúng mình quyết định cùng nhau viết tiếp những trang đẹp nhất của câu chuyện này.',
+    },
+  ],
+
+  /* ---------- ALBUM ẢNH ----------
+     Thêm/bớt dòng tùy ý. Bấm vào ảnh trên thiệp để xem phóng to. */
+  album: [
+    'images/album/album1.jpg', 'images/album/album2.jpg', 'images/album/album3.jpg',
+    'images/album/album4.jpg', 'images/album/album5.jpg', 'images/album/album6.jpg',
+    'images/album/album7.jpg', 'images/album/album8.jpg', 'images/album/album9.jpg',
+    'images/album/album10.jpg', 'images/album/album11.jpg', 'images/album/album12.jpg',
+  ],
+
   /* ---------- NGÀY CƯỚI ----------
      Giờ chính lễ / tiệc — dùng cho đồng hồ đếm ngược, lịch, tiêu đề.
      Định dạng: 'YYYY-MM-DDTHH:mm:00+07:00' (giữ nguyên +07:00 = giờ Việt Nam) */
