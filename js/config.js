@@ -49,11 +49,11 @@ window.WEDDING = {
        (vd ảnh dọc hiện trên màn hình ngang: '50% 20%' = ưu tiên giữ phần trên).
      ⚠️ Tên file phân biệt HOA/thường khi đưa lên mạng (.JPG khác .jpg). */
   heroSlides: [
-    'images/slide/slide1.jpg',
-    'images/slide/slide2.jpg',
-    'images/slide/slide3.jpg',
-    'images/slide/slide4.jpg',
-    'images/slide/slide5.jpg',
+    { src: 'images/slide/slide1.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide2.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide3.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide4.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide5.jpg', position: '50% 30%' },
     'images/slide/slide6.jpg',
     'images/slide/slide7.jpg',
     'images/slide/slide8.jpg',
