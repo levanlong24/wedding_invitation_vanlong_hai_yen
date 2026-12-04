@@ -118,7 +118,8 @@
       img.alt = i === 0 ? 'Ảnh cưới của cô dâu và chú rể' : '';
       img.decoding = 'async';
       img.dataset.src = item.src;
-      if (item.position) img.style.objectPosition = item.position;
+      if (item.position) img.style.setProperty('--pos', item.position);
+      if (item.positionPc) img.style.setProperty('--pos-pc', item.positionPc);
       pic.append(img);
       el.append(pic);
       box.append(el);
@@ -371,9 +372,6 @@
   }).join('');
   $$('#eventList .ticket').forEach((t, i) => { t.style.transitionDelay = `${i * 0.12}s`; });
 
-  const mapEvent = C.events.find((e) => e.showMap) || C.events[mainIdx] || C.events[C.events.length - 1];
-  $('#mapFrame').src = `https://www.google.com/maps?q=${encodeURIComponent(mapEvent.mapCoords || mapQuery(mapEvent))}&z=16&output=embed`;
-
   if (C.dressCode && C.dressCode.length) $('#swatches').innerHTML = C.dressCode.map((c) => `<i style="background:${esc(c)}" title="${esc(c)}"></i>`).join('');
   else $('#dresscode').hidden = true;
 
@@ -477,7 +475,11 @@
     lbCount.textContent = `${pad(lbIndex + 1)} / ${pad(lbList.length)}`;
   };
   const lbOpen = (fig) => {
-    lbList = gItems.filter((g) => !g.hidden);
+    // Thứ tự xem theo hàng ngang trên màn hình: từ trên xuống, mỗi hàng từ trái sang phải
+    lbList = gItems.filter((g) => !g.hidden)
+      .map((g) => ({ g, r: g.getBoundingClientRect() }))
+      .sort((a, b) => (Math.abs(a.r.top - b.r.top) > 4 ? a.r.top - b.r.top : a.r.left - b.r.left))
+      .map((x) => x.g);
     const i = lbList.indexOf(fig);
     if (i < 0) return;
     lbShow(i);

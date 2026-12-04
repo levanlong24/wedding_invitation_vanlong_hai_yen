@@ -12,22 +12,22 @@ window.WEDDING = {
   groom: {
     short: 'Văn Long',                       // Tên gọi ngắn — hiện ở bìa, tiêu đề lớn
     full: 'Lê Văn Long',                    // Họ tên đầy đủ
-    role: 'Trưởng nam',                  // Trưởng nam / Thứ nam / Út nam...
+    role: 'Chú rể',                  // Trưởng nam / Thứ nam / Út nam...
     father: 'Lê Văn Quân',                  // Tên bố (đã có sẵn chữ "Ông" phía trước)
     mother: 'Nguyễn Thị Lương',             // Tên mẹ (đã có sẵn chữ "Bà" phía trước)
     address: 'Xã Đại Đồng, tỉnh Hưng Yên',
-    bio: 'Một người mang đến cảm giác an tâm, biến những điều bình dị thành niềm vui và biến một người thành nơi để trở về.',
+    bio: 'Lớn lên trong vòng tay của bố mẹ, giờ anh muốn trao lại sự yêu thương ấy cho mái nhà của riêng mình.',
   },
 
   /* ---------- CÔ DÂU ---------- */
   bride: {
     short: 'Hải Yến',
     full: 'Vũ Thị Hải Yến',
-    role: 'Trưởng nữ',
+    role: 'Cô dâu',
     father: 'Vũ Văn Chiến',
     mother: 'Nguyễn Thị Xuyên',
     address: 'Xã Tiên Tiến, tỉnh Hưng Yên',
-    bio: 'Một người yêu cái đẹp, trân trọng những điều nhỏ bé và tin rằng hạnh phúc được tạo nên từ những điều bình dị.',
+    bio: 'Rời vòng tay bố mẹ, cô mang theo tất cả sự dịu dàng được dạy dỗ để vun đắp một gia đình mới.',
   },
 
   monogram: ['L', 'Y'],                  // 2 chữ cái viết tắt hiện ở logo/màn mở thiệp
@@ -35,8 +35,8 @@ window.WEDDING = {
   // Địa điểm hiện ngay dưới dòng "Hôn lễ được cử hành vào lúc ..." (phần lời mời)
   venue: {
     room: '',                                 // để '' nếu không cần
-    place: 'Tư gia nhà trai',
-    address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
+    place: 'Tại tư gia nhà gái',
+    address: 'Xóm Tây, thôn Phạm Xá, xã Tiên Tiến, tỉnh Hưng Yên',
   },
   hashtag: '#LongYenWedding',
 
@@ -50,9 +50,9 @@ window.WEDDING = {
      ⚠️ Tên file phân biệt HOA/thường khi đưa lên mạng (.JPG khác .jpg). */
   heroSlides: [
     { src: 'images/slide/slide1.jpg', position: '50% 30%' },
-    { src: 'images/slide/slide2.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide2.jpg', position: '50% 45%', positionPc: '50% 55%' },
     { src: 'images/slide/slide3.jpg', position: '50% 30%' },
-    { src: 'images/slide/slide4.jpg', position: '50% 30%' },
+    { src: 'images/slide/slide4.jpg', position: '50% 30%', positionPc: '50% 72%' }, // positionPc: vị trí khung riêng cho máy tính
     { src: 'images/slide/slide5.jpg', position: '50% 30%' },
     'images/slide/slide6.jpg',
     'images/slide/slide7.jpg',
@@ -68,27 +68,27 @@ window.WEDDING = {
   story: [
     {
       img: 'images/our-love-story/lan-dau-gap.jpg',
-      label: 'Khởi đầu',
-      title: 'Lần đầu gặp gỡ',
-      text: 'Có những cuộc gặp tưởng như rất đỗi bình thường, nhưng lại là khởi đầu của cả một hành trình. Ngày ấy, chúng mình gặp nhau như thế.',
+      label: 'Duyên phận',
+      title: 'Một ánh nhìn',
+      text: 'Giữa bao nhiêu người lướt qua trong đời, có một ánh mắt khiến lòng mình chững lại. Chẳng ai ngờ, khoảnh khắc ấy lại là lời chào của cả một tương lai.',
     },
     {
       img: 'images/our-love-story/hen-ho-2.JPG',
-      label: 'Thương nhau',
-      title: 'Chính thức hẹn hò',
-      text: 'Từ những tin nhắn hỏi han, những buổi hẹn đầu còn ngại ngùng, hai đứa dần trở thành một phần không thể thiếu trong ngày của nhau.',
+      label: 'Thấu hiểu',
+      title: 'Học cách thương nhau',
+      text: 'Có những ngày vui, cũng có lúc giận hờn vu vơ. Nhưng chính những lần nhường nhịn ấy đã dạy hai đứa biết lắng nghe và nắm tay nhau chặt hơn.',
     },
     {
       img: 'images/our-love-story/di-muon-noi.jpg',
-      label: 'Hành trình',
-      title: 'Cùng nhau đi muôn nơi',
-      text: 'Mỗi chuyến đi, mỗi con đường đã qua đều đẹp hơn vì có nhau. Điều đẹp nhất của mỗi hành trình không phải là nơi đến, mà là người đi cùng.',
+      label: 'Đồng hành',
+      title: 'Bình yên là có nhau',
+      text: 'Mỗi miền đất cùng đặt chân đến, mỗi bình minh cùng ngắm nhìn đều thành kỷ niệm. Đi càng xa, hai đứa càng hiểu nơi bình yên nhất là bên cạnh nhau.',
     },
     {
       img: 'images/our-love-story/cau-hon.jpg',
-      label: 'Hẹn ước',
-      title: 'Về chung một nhà',
-      text: 'Và rồi, một lời cầu hôn, một cái gật đầu. Chúng mình quyết định cùng nhau viết tiếp những trang đẹp nhất của câu chuyện này.',
+      label: 'Trọn đời',
+      title: 'Nắm tay trọn kiếp',
+      text: 'Hôm nay, chúng mình xin phép hai bên gia đình để chính thức trở thành người một nhà. Từ đây, mọi buồn vui đều có nhau, mọi con đường đều đi cùng nhau.',
     },
   ],
 
@@ -104,8 +104,8 @@ window.WEDDING = {
   /* ---------- NGÀY CƯỚI ----------
      Giờ chính lễ / tiệc — dùng cho đồng hồ đếm ngược, lịch, tiêu đề.
      Định dạng: 'YYYY-MM-DDTHH:mm:00+07:00' (giữ nguyên +07:00 = giờ Việt Nam) */
-  date: '2026-12-20T12:00:00+07:00',            // Hôn lễ 12:00 ngày 20/12/2026
-  lunar: 'Tức ngày 12 tháng 11 năm Bính Ngọ',   // ⚠️ Nhớ kiểm tra lại ngày âm lịch
+  date: '2026-12-19T11:00:00+07:00',            // Hôn lễ 11:00 thứ 7 ngày 19/12/2026
+  lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // 19/12/2026 = 11/11 âm lịch Bính Ngọ (đã kiểm tra)
   rsvpDeadline: '10.12.2026',                   // Hạn khách xác nhận tham dự
 
   /* ---------- CÁC SỰ KIỆN ----------
@@ -123,10 +123,10 @@ window.WEDDING = {
       icon: 'rings',
       title: 'Lễ Vu Quy',
       host: 'Tại nhà gái',
-      date: '2026-12-19T16:00:00+07:00',
-      lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // ⚠️ Nhớ kiểm tra lại ngày âm lịch
+      date: '2026-12-20T11:00:00+07:00',
+      lunar: 'Tức ngày 12 tháng 11 năm Bính Ngọ',   // 20/12/2026 = 12/11 âm lịch Bính Ngọ
       place: 'Tư gia nhà gái',
-      address: 'Xã Tiên Tiến, tỉnh Hưng Yên',
+      address: 'Xóm Tây, thôn Phạm Xá, xã Tiên Tiến, tỉnh Hưng Yên',
       directions: false,
       hours: 1.5,
     },
@@ -134,7 +134,8 @@ window.WEDDING = {
       icon: 'home',
       title: 'Lễ Thành Hôn',
       host: 'Tại nhà trai',
-      date: '2026-12-20T16:30:00+07:00',
+      date: '2026-12-20T13:00:00+07:00',
+      lunar: 'Tức ngày 12 tháng 11 năm Bính Ngọ',   // 20/12/2026 = 12/11 âm lịch Bính Ngọ
       place: 'Tư gia nhà trai',
       address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
       directions: false,
@@ -145,12 +146,14 @@ window.WEDDING = {
       icon: 'glass',
       title: 'Tiệc Cưới',
       host: 'Trân trọng kính mời',
-      date: '2026-12-20T16:30:00+07:00',
+      date: '2026-12-19T16:30:00+07:00',
+      lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // 19/12/2026 = 11/11 âm lịch Bính Ngọ
       main: true,                 // thẻ lớn cuối dòng thời gian
-      place: 'Tư gia nhà trai',
-      address: 'Xóm Trên, thôn Đại Từ, xã Đại Đồng, tỉnh Hưng Yên',
+      place: 'Tư gia nhà gái',
+      address: 'Xóm Tây, thôn Phạm Xá, xã Tiên Tiến, tỉnh Hưng Yên',
       hours: 3,
-      mapUrl: 'https://maps.app.goo.gl/EqRqfgSACVykYANe8',
+      mapUrl: 'https://www.google.com/maps/place/Minh+Chi%E1%BA%BFn+-+C%E1%BB%ADa+h%C3%A0ng+th%E1%BB%A9c+%C4%83n+ch%C4%83n+nu%C3%B4i/@20.6819603,106.1160704,13z/data=!4m22!1m15!4m14!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!3m5!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!8m2!3d20.6819603!4d106.1922881!16s%2Fg%2F11hz6gp91x?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D',
+      mapCoords: '20.6819603,106.1922881',   // ghim đúng vị trí trên bản đồ lớn
     },
   ],
 
@@ -161,7 +164,7 @@ window.WEDDING = {
   /* ---------- MỪNG CƯỚI ---------- */
   bank: {
     groom: { bank: 'ACB', number: '2810567', owner: 'LE VAN LONG', qr: '' },
-    bride: { bank: 'BIDV', number: '2153197784', owner: 'VU THI HAI YEN', qr: '' },
+    bride: { bank: 'BIDV', number: '2153197784', owner: 'VU THI HAI YEN', qr: 'images/qr-bank/qr-co-dau.jpg' },
   },
   gift: 'bride',                         // Hộp mừng cưới hiện tài khoản của ai: 'bride' hoặc 'groom'
   guestSide: 'Nhà gái',                  // Chọn sẵn "Bạn là khách của" trong form xác nhận (link tiệc cưới)

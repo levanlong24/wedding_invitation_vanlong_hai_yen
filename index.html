@@ -126,12 +126,14 @@
     <section class="section paper invite" id="invite">
       <div class="container narrow center">
         <p class="verse rv" data-rv="blur">
-          “Yêu nhau không phải là nhìn nhau,<br />mà là cùng nhau nhìn về một hướng.”
+          “Giữa hàng triệu ngã rẻ của cuộc đời,<br />thật may vì chúng mình đã chọn cùng một lối.”
           <span>Antoine de Saint-Exupéry</span>
         </p>
 
         <div class="flourish rv" aria-hidden="true"><svg viewBox="0 0 240 24"><path d="M2 12h88M150 12h88" /><path d="M120 3c-6 6-6 12 0 18 6-6 6-12 0-18z" /><circle cx="100" cy="12" r="2.2" /><circle cx="140" cy="12" r="2.2" /></svg></div>
 
+        <div class="invite-card">
+        <span class="invite-card__crest rv" data-rv="zoom" aria-hidden="true">囍</span>
         <div class="families">
           <div class="family rv" data-rv="left">
             <p class="eyebrow">Nhà trai</p>
@@ -139,6 +141,7 @@
             <p class="family__parent">Bà <span data-cfg="groom.mother"></span></p>
             <p class="family__addr" data-cfg="groom.address"></p>
           </div>
+          <span class="families__line" aria-hidden="true"></span>
           <div class="family rv" data-rv="right">
             <p class="eyebrow">Nhà gái</p>
             <p class="family__parent">Ông <span data-cfg="bride.father"></span></p>
@@ -147,7 +150,7 @@
           </div>
         </div>
 
-        <p class="invite__lead rv">Trân trọng báo tin lễ thành hôn của con chúng tôi</p>
+        <p class="invite__lead rv">Lễ thành hôn của con chúng tôi</p>
 
         <div class="invite__couple">
           <div class="rv" data-rv="zoom">
@@ -174,6 +177,7 @@
             <span data-cfg="venue.address"></span>
           </p>
         </div>
+        </div><!-- /invite-card -->
 
         <p class="invite__guest rv" id="inviteGuest" hidden>
           Sự hiện diện của <strong></strong> là niềm vui và vinh hạnh của <span data-cfg="guestLineWe">chúng mình</span>.
@@ -200,7 +204,7 @@
           <article class="person rv" data-rv="left">
             <div class="portrait" data-tilt>
               <div class="portrait__frame"></div>
-              <div class="portrait__img"><img src="images/profile/chu-re.jpg" alt="Chú rể" loading="lazy" /></div>
+              <div class="portrait__img"><img class="portrait__photo--groom" src="images/profile/chu-re.jpg" alt="Chú rể" loading="lazy" /></div>
             </div>
             <p class="eyebrow">Chú rể</p>
             <h3 class="person__name gold-text" data-cfg="groom.short"></h3>
@@ -212,7 +216,7 @@
           <article class="person rv" data-rv="right">
             <div class="portrait" data-tilt>
               <div class="portrait__frame"></div>
-              <div class="portrait__img"><img src="images/profile/co-dau.jpg" alt="Cô dâu" loading="lazy" /></div>
+              <div class="portrait__img"><img class="portrait__photo--bride" src="images/profile/co-dau.jpg" alt="Cô dâu" loading="lazy" /></div>
             </div>
             <p class="eyebrow">Cô dâu</p>
             <h3 class="person__name gold-text" data-cfg="bride.short"></h3>
@@ -246,7 +250,7 @@
       </div>
       <div class="quote__shade"></div>
       <blockquote class="quote__text">
-        <p data-split>Mình về chung một nhà, từ nay sớm tối có nhau.</p>
+        <p data-split>Một đời không dài, nhưng đủ để thương một người trọn vẹn.</p>
       </blockquote>
     </section>
 
@@ -261,10 +265,6 @@
         <div class="events__grid">
           <div class="calendar rv" data-rv="zoom" id="calendar" aria-label="Lịch ngày cưới"></div>
           <ol class="tickets" id="eventList"></ol>
-        </div>
-
-        <div class="map rv">
-          <iframe id="mapFrame" title="Bản đồ địa điểm" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
 
         <div class="dresscode rv" id="dresscode">
