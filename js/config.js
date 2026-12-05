@@ -106,8 +106,8 @@ window.WEDDING = {
   /* ---------- NGÀY CƯỚI ----------
      Giờ chính lễ / tiệc — dùng cho đồng hồ đếm ngược, lịch, tiêu đề.
      Định dạng: 'YYYY-MM-DDTHH:mm:00+07:00' (giữ nguyên +07:00 = giờ Việt Nam) */
-  date: '2026-12-19T11:00:00+07:00',            // Hôn lễ 11:00 thứ 7 ngày 19/12/2026
-  lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // 19/12/2026 = 11/11 âm lịch Bính Ngọ (đã kiểm tra)
+  date: '2026-12-20T11:00:00+07:00',            // Hôn lễ 11:00 Chủ nhật ngày 20/12/2026
+  lunar: 'Tức ngày 12 tháng 11 năm Bính Ngọ',   // 20/12/2026 = 12/11 âm lịch Bính Ngọ
   rsvpDeadline: '10.12.2026',                   // Hạn khách xác nhận tham dự
 
   /* ---------- CÁC SỰ KIỆN ----------
@@ -121,6 +121,19 @@ window.WEDDING = {
      main: true → sự kiện chính, hiện thành thẻ lớn ở cuối dòng thời gian
        (các sự kiện khác là mốc nhỏ). room: số phòng, hiện trên thẻ chính */
   events: [
+    {
+      icon: 'glass',
+      title: 'Tiệc Cưới',
+      host: 'Trân trọng kính mời',
+      date: '2026-12-19T16:30:00+07:00',          // 16:30 thứ 7 ngày 19/12/2026
+      lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // 19/12/2026 = 11/11 âm lịch Bính Ngọ
+      main: true,                 // thẻ lớn, đứng đầu danh sách
+      place: 'Tư gia nhà gái',
+      address: 'Xóm Tây, thôn Phạm Xá, xã Tiên Tiến, tỉnh Hưng Yên',
+      hours: 3,
+      mapUrl: 'https://www.google.com/maps/place/Minh+Chi%E1%BA%BFn+-+C%E1%BB%ADa+h%C3%A0ng+th%E1%BB%A9c+%C4%83n+ch%C4%83n+nu%C3%B4i/@20.6819603,106.1160704,13z/data=!4m22!1m15!4m14!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!3m5!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!8m2!3d20.6819603!4d106.1922881!16s%2Fg%2F11hz6gp91x?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D',
+      mapCoords: '20.6819603,106.1922881',   // ghim đúng vị trí trên bản đồ lớn
+    },
     {
       icon: 'rings',
       title: 'Lễ Vu Quy',
@@ -143,19 +156,6 @@ window.WEDDING = {
       directions: false,
       hours: 1.5,
       mapUrl: 'https://maps.app.goo.gl/EqRqfgSACVykYANe8',
-    },
-    {
-      icon: 'glass',
-      title: 'Tiệc Cưới',
-      host: 'Trân trọng kính mời',
-      date: '2026-12-19T16:30:00+07:00',
-      lunar: 'Tức ngày 11 tháng 11 năm Bính Ngọ',   // 19/12/2026 = 11/11 âm lịch Bính Ngọ
-      main: true,                 // thẻ lớn cuối dòng thời gian
-      place: 'Tư gia nhà gái',
-      address: 'Xóm Tây, thôn Phạm Xá, xã Tiên Tiến, tỉnh Hưng Yên',
-      hours: 3,
-      mapUrl: 'https://www.google.com/maps/place/Minh+Chi%E1%BA%BFn+-+C%E1%BB%ADa+h%C3%A0ng+th%E1%BB%A9c+%C4%83n+ch%C4%83n+nu%C3%B4i/@20.6819603,106.1160704,13z/data=!4m22!1m15!4m14!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!1m6!1m2!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!2zTWluaCBDaGnhur9uIC0gQ-G7rWEgaMOgbmcgdGjhu6ljIMSDbiBjaMSDbiBudcO0aSwgUGjhuqFtIFjDoSwgVGnDqm4gVGnhur9uLCBIxrBuZyBZw6puLCBWaeG7h3QgTmFt!2m2!1d106.1922884!2d20.6819603!3m5!1s0x3135ebf3f78844ad:0x1d6fadcd8abda658!8m2!3d20.6819603!4d106.1922881!16s%2Fg%2F11hz6gp91x?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D',
-      mapCoords: '20.6819603,106.1922881',   // ghim đúng vị trí trên bản đồ lớn
     },
   ],
 
