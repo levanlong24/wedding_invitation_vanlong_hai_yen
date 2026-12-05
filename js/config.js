@@ -45,18 +45,20 @@ window.WEDDING = {
      Mỗi ảnh có thể viết 1 trong 2 kiểu:
        'images/abc.jpg'                                 → dùng 1 ảnh cho cả máy tính lẫn điện thoại
        { src: 'images/ngang.jpg', mobile: 'images/doc.jpg' }  → ảnh riêng cho điện thoại (ảnh DỌC)
-     Thêm position: 'center 30%' nếu muốn chỉnh phần ảnh được giữ lại khi bị cắt
-       (vd ảnh dọc hiện trên màn hình ngang: '50% 20%' = ưu tiên giữ phần trên).
+     focus: 'x% y%' = vị trí TÂM của người/cặp đôi trong ảnh (tính từ góc trên-trái):
+       x: 0% = mép trái, 100% = mép phải · y: 0% = mép trên, 100% = mép dưới.
+       Thiệp tự đặt điểm này vào GIỮA khung (cả điện thoại lẫn máy tính).
+       focusPc (không bắt buộc): điểm tâm riêng cho máy tính, nếu muốn khác điện thoại.
      ⚠️ Tên file phân biệt HOA/thường khi đưa lên mạng (.JPG khác .jpg). */
   heroSlides: [
-    { src: 'images/slide/slide1.jpg', position: '50% 30%' },
-    { src: 'images/slide/slide2.jpg', position: '50% 45%', positionPc: '50% 55%' },
-    { src: 'images/slide/slide3.jpg', position: '50% 30%' },
-    { src: 'images/slide/slide4.jpg', position: '50% 30%', positionPc: '50% 72%' }, // positionPc: vị trí khung riêng cho máy tính
-    { src: 'images/slide/slide5.jpg', position: '50% 30%' },
-    'images/slide/slide6.jpg',
-    'images/slide/slide7.jpg',
-    'images/slide/slide8.jpg',
+    { src: 'images/slide/slide1.jpg', focus: '50% 42%' }, // cặp đôi, nền trắng hoa
+    { src: 'images/slide/slide2.jpg', focus: '53% 48%' }, // cặp đôi trước cửa kính
+    { src: 'images/slide/slide3.jpg', focus: '48% 36%' }, // cặp đôi nâng ly, rèm đỏ
+    { src: 'images/slide/slide4.jpg', focus: '45% 58%' }, // chú rể đứng, cô dâu ngồi ghế
+    { src: 'images/slide/slide5.jpg', focus: '45% 38%' }, // cặp đôi ôm nhau, nền trắng
+    { src: 'images/slide/slide6.jpg', focus: '48% 50%' }, // cặp đôi quay lưng (ảnh ngang)
+    { src: 'images/slide/slide7.jpg', focus: '46% 40%' }, // cô dâu ngồi một mình (ảnh ngang)
+    { src: 'images/slide/slide8.jpg', focus: '45% 40%' }, // cặp đôi bên bàn tiệc (ảnh ngang)
   ],
   heroMode: 'marquee',    // 'slide'   = từng ảnh toàn màn hình trượt ngang, lặp vô tận
                           // 'marquee' = dải nhiều ảnh trôi ngang liên tục không dừng

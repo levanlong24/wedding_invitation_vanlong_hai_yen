@@ -106,7 +106,7 @@
   const hero = (() => {
     const box = $('#heroSlides');
     const list = (C.heroSlides || []).map((s) => (typeof s === 'string' ? { src: s } : s)).filter((s) => s && s.src);
-    if (!list.length) return { start() {} };
+    if (!list.length) return { start() {}, fit() {} };
     const interval = Math.max(4, C.heroInterval || 5) * 1000;
     box.style.setProperty('--kb', `${(interval + 1800) / 1000}s`);
     const slides = list.map((item, i) => {
@@ -120,6 +120,10 @@
       img.dataset.src = item.src;
       if (item.position) img.style.setProperty('--pos', item.position);
       if (item.positionPc) img.style.setProperty('--pos-pc', item.positionPc);
+      // focus: 'x% y%' = điểm cần nằm giữa khung (tâm của người/cặp đôi trong ảnh)
+      const toF = (v) => { const m = String(v || '').match(/(-?[\d.]+)%?\s+(-?[\d.]+)%?/); return m ? [m[1] / 100, m[2] / 100] : null; };
+      const focus = toF(item.focus);
+      const focusPc = toF(item.focusPc) || focus;
       pic.append(img);
       el.append(pic);
       box.append(el);
@@ -129,8 +133,29 @@
         if (so) so.srcset = so.dataset.srcset;
         img.src = img.dataset.src;
       };
-      return { el, load };
+      img.addEventListener('load', () => fitOne(slide));
+      const slide = { el, load, img, focus, focusPc };
+      return slide;
     });
+    // Đặt ảnh sao cho điểm focus nằm đúng GIỮA khung: phủ kín khung như object-fit: cover,
+    // phóng to thêm vừa đủ (tối đa 30%) khi cần để có chỗ dịch người vào giữa theo chiều ngang.
+    let boxW = 0, boxH = 0;
+    function fitOne(s) {
+      const f = innerWidth >= 768 ? s.focusPc : s.focus;
+      const iw = s.img.naturalWidth, ih = s.img.naturalHeight;
+      if (!f || !iw || !boxW) return;
+      const cover = Math.max(boxW / iw, boxH / ih);
+      const needX = boxW / (2 * Math.max(0.05, Math.min(f[0], 1 - f[0])) * iw);
+      const k = Math.min(cover * 1.3, Math.max(cover, needX)); // chỉ phóng thêm để căn giữa trái–phải
+      const rw = iw * k, rh = ih * k;
+      const left = clamp(boxW / 2 - f[0] * rw, boxW - rw, 0);
+      const top = clamp(boxH / 2 - f[1] * rh, boxH - rh, 0);
+      Object.assign(s.img.style, {
+        position: 'absolute', maxWidth: 'none', objectFit: 'fill',
+        width: `${rw}px`, height: `${rh}px`, left: `${left}px`, top: `${top}px`,
+        transformOrigin: `${boxW / 2 - left}px ${boxH / 2 - top}px`, // zoom quanh tâm khung
+      });
+    }
     slides[0].load();
     if (slides[1]) slides[1].load();
     let cur = 0, timer = null;
@@ -146,6 +171,11 @@
       cur = n;
     };
     return {
+      fit(w, h) {
+        if (Math.abs(w - boxW) < 0.5 && Math.abs(h - boxH) < 0.5) return;
+        boxW = w; boxH = h;
+        slides.forEach(fitOne);
+      },
       start() {
         if (slides.length < 2 || timer) return;
         timer = setInterval(() => { if (!document.hidden) next(); }, interval);
@@ -158,14 +188,17 @@
      --------------------------------------------------------------- */
   const heroEl = $('#home');
   const win = $('#heroWindow');
+  const slidesBox = $('#heroSlides');
   const line = $('#heroLine');
   const intro = $('#heroIntro');
   const final = $('#heroFinal');
   const scrollHint = $('#heroScroll');
   const ease = (t) => 1 - Math.pow(1 - t, 3);
 
+  const stage = $('#heroStage');
   const updateHero = () => {
-    const vw = innerWidth, vh = innerHeight;
+    // dùng kích thước thật của khung sân khấu (100svh), không phải cửa sổ → ảnh và viền vàng luôn đồng tâm
+    const vw = stage.clientWidth || innerWidth, vh = stage.clientHeight || innerHeight;
     const r = heroEl.getBoundingClientRect();
     const total = Math.max(1, r.height - vh);
     const p = reduceMotion ? 1 : clamp(-r.top / total);
@@ -180,9 +213,12 @@
     const bottom = vh - top - h;
     const rad = (w / 2) * (1 - e);
     win.style.clipPath = `inset(${top}px ${side}px ${bottom}px ${side}px round ${rad}px ${rad}px 0 0)`;
+    // ảnh co giãn theo đúng khung vòm (không phải cả màn hình) → không bị lệch so với khung
+    slidesBox.style.inset = `${top}px ${side}px ${bottom}px ${side}px`;
+    hero.fit(w, h);
     win.style.setProperty('--shade', String(0.25 + 0.5 * e));
     // đường viền vàng bao quanh khung vòm
-    line.style.cssText = `left:${side - 10}px;top:${top - 10}px;width:${w + 20}px;height:${h + 10}px;border-radius:${rad + 10}px ${rad + 10}px 0 0;opacity:${1 - e * 1.4}`;
+    line.style.cssText = `left:${side - 10}px;top:${top - 10}px;width:${w + 20}px;height:${h + 20}px;border-radius:${rad + 10}px ${rad + 10}px 0 0;opacity:${1 - e * 1.4}`;
     intro.style.opacity = String(clamp(1 - e * 1.8));
     intro.style.transform = `translateY(${-e * 60}px)`;
     const f = clamp((p - 0.55) / 0.3);

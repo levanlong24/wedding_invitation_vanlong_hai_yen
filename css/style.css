@@ -291,7 +291,7 @@ h1, h2, h3, p { margin: 0; }
 @media (min-width: 768px) { .hero__slide img { object-position: var(--pos-pc, var(--pos, 50% 50%)); } }
 .hero__slide.is-active { opacity: 1; }
 .hero__slide.is-active img { animation: kenburns var(--kb, 7s) linear forwards; }
-@keyframes kenburns { from { transform: scale(1.14) translate(1%, 1%); } to { transform: scale(1.02) translate(0, 0); } }
+@keyframes kenburns { from { transform: scale(1.14); } to { transform: scale(1.02); } }
 .hero__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,4,8,.15) 40%, rgba(20,4,8,.75) 100%); opacity: var(--shade, .4); }
 .hero__arch-line {
   position: absolute; pointer-events: none;
