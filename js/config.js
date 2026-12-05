@@ -73,7 +73,7 @@ window.WEDDING = {
       text: 'Giữa bao nhiêu người lướt qua trong đời, có một ánh mắt khiến lòng mình chững lại. Chẳng ai ngờ, khoảnh khắc ấy lại là lời chào của cả một tương lai.',
     },
     {
-      img: 'images/our-love-story/hen-ho-2.JPG',
+      img: 'images/our-love-story/hen-ho-2.jpg',
       label: 'Thấu hiểu',
       title: 'Học cách thương nhau',
       text: 'Có những ngày vui, cũng có lúc giận hờn vu vơ. Nhưng chính những lần nhường nhịn ấy đã dạy hai đứa biết lắng nghe và nắm tay nhau chặt hơn.',
