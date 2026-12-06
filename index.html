@@ -82,9 +82,9 @@
     <a href="#home" class="nav__logo"><span data-cfg="monogram.0">L</span><em>&amp;</em><span data-cfg="monogram.1">Y</span></a>
     <ul class="nav__links">
       <li><a href="#invite">Lời mời</a></li>
+      <li><a href="#events">Sự kiện</a></li>
       <li><a href="#couple">Cặp đôi</a></li>
       <li><a href="#story">Chuyện tình</a></li>
-      <li><a href="#events">Sự kiện</a></li>
       <li><a href="#album">Album</a></li>
       <li><a href="#rsvp">Xác nhận</a></li>
       <li><a href="#gift">Mừng cưới</a></li>
@@ -122,7 +122,7 @@
   </header>
 
   <main>
-    <!-- ============ 2. LỜI MỜI + ĐẾM NGƯỢC ============ -->
+    <!-- ============ 2. LỜI MỜI ============ -->
     <section class="section paper invite" id="invite">
       <div class="container narrow center">
         <p class="verse rv" data-rv="blur">
@@ -182,6 +182,26 @@
         <p class="invite__guest rv" id="inviteGuest" hidden>
           Sự hiện diện của <strong></strong> là niềm vui và vinh hạnh của <span data-cfg="guestLineWe">chúng mình</span>.
         </p>
+      </div>
+    </section>
+
+    <!-- ============ 3. SỰ KIỆN + ĐẾM NGƯỢC (nội dung ở js/config.js → events) ============ -->
+    <section class="section paper events" id="events">
+      <div class="container">
+        <header class="sec-head rv">
+          <p class="script gold-text">When &amp; Where</p>
+          <h2 class="sec-title">Sự kiện cưới</h2>
+        </header>
+
+        <div class="events__grid">
+          <div class="calendar rv" data-rv="zoom" id="calendar" aria-label="Lịch ngày cưới"></div>
+          <ol class="tickets" id="eventList"></ol>
+        </div>
+
+        <div class="dresscode rv" id="dresscode">
+          <p class="eyebrow">Dress code</p>
+          <div class="swatches" id="swatches"></div>
+        </div>
 
         <div class="countdown rv" id="countdown" aria-label="Đếm ngược đến ngày cưới">
           <div class="cd"><b data-cd="d">00</b><span>Ngày</span></div>
@@ -192,7 +212,7 @@
       </div>
     </section>
 
-    <!-- ============ 3. CÔ DÂU & CHÚ RỂ ============ -->
+    <!-- ============ 4. CÔ DÂU & CHÚ RỂ ============ -->
     <section class="section velvet couple" id="couple">
       <div class="container">
         <header class="sec-head rv">
@@ -226,7 +246,7 @@
       </div>
     </section>
 
-    <!-- ============ 4. CHUYỆN TÌNH YÊU (nội dung ở js/config.js → story) ============ -->
+    <!-- ============ 5. CHUYỆN TÌNH YÊU (nội dung ở js/config.js → story) ============ -->
     <section class="section paper story" id="story">
       <div class="container">
         <header class="sec-head rv">
@@ -240,7 +260,7 @@
       </div>
     </section>
 
-    <!-- ============ 5. ẢNH NGANG + TRÍCH DẪN ============ -->
+    <!-- ============ 6. ẢNH NGANG + TRÍCH DẪN ============ -->
     <section class="quote" aria-label="Trích dẫn">
       <div class="quote__media">
         <picture>
@@ -252,26 +272,6 @@
       <blockquote class="quote__text">
         <p data-split>Một đời không dài, nhưng đủ để thương một người trọn vẹn.</p>
       </blockquote>
-    </section>
-
-    <!-- ============ 6. SỰ KIỆN (nội dung ở js/config.js → events) ============ -->
-    <section class="section paper events" id="events">
-      <div class="container">
-        <header class="sec-head rv">
-          <p class="script gold-text">When &amp; Where</p>
-          <h2 class="sec-title">Sự kiện cưới</h2>
-        </header>
-
-        <div class="events__grid">
-          <div class="calendar rv" data-rv="zoom" id="calendar" aria-label="Lịch ngày cưới"></div>
-          <ol class="tickets" id="eventList"></ol>
-        </div>
-
-        <div class="dresscode rv" id="dresscode">
-          <p class="eyebrow">Dress code</p>
-          <div class="swatches" id="swatches"></div>
-        </div>
-      </div>
     </section>
 
     <!-- ============ 7. ALBUM (danh sách ảnh ở js/config.js → album) ============ -->
