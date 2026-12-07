@@ -68,6 +68,12 @@
     $('#guestName').textContent = guest;
     const ig = $('#inviteGuest');
     $('strong', ig).textContent = guest;
+    // Đổi cách xưng theo từ đầu tiên của tên: "Anh..." → chúng em, "Cô..." → chúng cháu, "Em..." → anh & chị, "Bạn..." → chúng mình
+    const first = guest.normalize('NFC').toLowerCase()
+      .replace(/^(gia đình|vợ chồng|nhà)\s+/, '')
+      .split(/[\s\/,&+-]+/)[0];
+    const pr = (C.guestPronouns || []).find((p) => p.words.some((w) => w === first));
+    if (pr) $('[data-cfg="guestLineWe"]', ig).textContent = pr.we;
     ig.hidden = false;
     const nameInput = $('#rsvpForm [name=name]');
     nameInput.defaultValue = guest.slice(0, 80);

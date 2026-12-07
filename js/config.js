@@ -171,6 +171,14 @@ window.WEDDING = {
   gift: 'bride',                         // Hộp mừng cưới hiện tài khoản của ai: 'bride' hoặc 'groom'
   guestSide: 'Nhà gái',                  // Chọn sẵn "Bạn là khách của" trong form xác nhận (link tiệc cưới)
   guestLineWe: 'chúng mình',             // Cách xưng ở câu "Cùng hai gia đình, ... trân trọng báo tin" và "...niềm vui và vinh hạnh của ..."
+  // Câu "Sự hiện diện của [khách] là niềm vui và vinh hạnh của ..." tự đổi cách xưng theo TỪ ĐẦU TIÊN của tên khách (?to=...)
+  // (bỏ qua "gia đình", "vợ chồng", "nhà" ở đầu). Tên không bắt đầu bằng các từ dưới đây → dùng guestLineWe.
+  guestPronouns: [
+    { words: ['anh', 'chị'],                                               we: 'chúng em' },
+    { words: ['cô', 'dì', 'chú', 'bác', 'ông', 'bà', 'cậu', 'mợ', 'thím'], we: 'chúng cháu' },
+    { words: ['em'],                                                       we: 'anh & chị' },
+    { words: ['bạn'],                                                      we: 'chúng mình' },
+  ],
   rsvpEvent: 'tiệc cưới',               // Phần xác nhận: "Xác nhận tham dự ..." và "Bạn sẽ đến dự ... chứ?"
 
   /* ---------- NHẠC NỀN ----------
